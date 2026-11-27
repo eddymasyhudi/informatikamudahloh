@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { HashRouter as Router, Routes, Route } from "react-router-dom";
 import { Navbar } from "./components/Navbar";
 import { Footer } from "./components/Footer";
 import { Dashboard } from "./pages/Dashboard";
@@ -24,6 +24,7 @@ export default function App() {
             <Route path="/tugas" element={<Assignments />} />
             <Route path="/asesmen" element={<Assessments />} />
             <Route path="/profil" element={<AboutMe />} />
+            <Route path="*" element={<Dashboard />} />
           </Routes>
         </main>
         <Footer />
